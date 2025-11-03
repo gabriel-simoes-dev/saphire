@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  margin: 0px; 
+  padding: 0px;
+  font-family: "Roboto", sans-serif;
+  background-color: #EEEEEE;
+  font-weight: 500px;
+ 
+}
+
+.artigo{
+   background: linear-gradient(135deg, #0E333D, #195E70);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+h1{
+  background: linear-gradient(135deg, #0E333D, #195E70);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+
+ h3{
+   background: linear-gradient(135deg, #0E333D, #195E70);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+ 
+h1,
+h2,
+h3,
+h4,
+p {
+    margin: 0px;
+    padding: 0px;
+}
+
+ul{
+  list-style: none;  
+}
+
+img{
+ max-width: 100%;   
+}
+
+a{
+ text-decoration: none;
+ color:#0E333D; 
+ font-weight: bold;  
+ font-size: 20px;
+}
+
+.cabecalho {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  justify-content: space-between; 
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  font-family: "Inter", sans-serif; 
+}
+
+.casa img {
+ border-radius: 40px;
+ object-fit: cover;   
+}
+
+.container {
+  max-width: 1200px; 
+  display: grid; 
+  gap: 100px;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 auto;
+  margin-top: 60px;
+}
+
+
+.espaco {
+  margin-bottom: 100px;
+}
+
+
+.recorte img {
+ height: 366px; 
+ width: 549px;
+ object-fit: cover;
+ object-position: center 70%;
+}
+
+.textos h1 {
+  font-size: 2.5rem;  
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.textos p {
+  font-size: 1.1rem;  
+  line-height: 1.3;
+}
+
+.botao {
+  font-weight: 500;
+  padding: 15px 40px;
+  margin-top: 20px; 
+  display: block;
+  color: #EEEEEE;
+  background-color: #0E333D;
+  justify-self: left;
+  border-radius: 10px;
+  
+}
+
+.container-dois {
+  max-width: 1200px;
+  margin: 0 auto;
+
+}
+
+.container-dois h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+ }
+
+ .um {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  margin-bottom: 20px;
+  gap: 30px;
+  align-items: center;
+ }
+
+ .um h3 {
+  font-size: 2rem;
+  max-width: 30ch;
+  margin-bottom: 20px;
+ }
+
+ .um img{
+  border-radius: 40px;
+ }
+
+ .um p{
+  font-size: 15px;
+  max-width: 80ch;
+ }
+
+.cta h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+ .cta {
+  background: linear-gradient(135deg, #0E333D, #195E70);
+  color: white;
+  text-align: center;
+  padding: 60px 40px;
+  border-radius: 40px;
+  max-width: 900px;
+  margin: 80px auto;
+  font-family: "Roboto", sans-serif;
+}
+
+
+.cta h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+
+.cta p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #e3e3e3;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+
+.cta button {
+  background-color: white;
+  color: #0E333D;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cta button:hover {
+  background-color: #f1f1f1;
+  transform: scale(1.05);
+}
+
+.conteudo-principal button:hover {
+ background-color: #195E70;
+  transform: scale(1.05) 
+}
+
+.sss button:hover {
+  background-color: #195E70;
+  transform: scale(1.05) 
+}
+
+.rodape {
+ display: grid;
+ max-width: 1200px;
+ margin: 0 auto;
+ justify-content: space-between;
+ grid-template-columns: 1fr 1fr;
+}
+
+footer {
+  background-color: #18596B;
+}
+
+.naveg{
+  display: flex;
+  gap: 35px;
+  padding: 90px;
+  margin: 0 auto;
+}
+
+.finais {
+  object-fit: cover;
+  margin-top: 100px;
+}
+
+  .footer-final {
+    align-items: center;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #18596B;
+  }
+
+  .footer-final{
+    color: white;
+  }
+  
+
+  .hr-final{
+    margin: 0px;
+    align-items: center;              
+  align-self: center;
+  
+  }
+
+  footer {
+  color: white;
+}
+
+.naveg a{
+  color: white;
+  font-size: 14px;
+  font-weight: 300;
+}
+ 
+.naveg h4{
+  padding: 10px;
+  align-items: center;
+  font-weight: 800;
+}
+
+.lema{
+  font-size: 16px;
+  font-weight: 300;
+}
+  
+footer h4, a{
+  white-space: nowrap;
+}
+
+
+
+
+
+
+
